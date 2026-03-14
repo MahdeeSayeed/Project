@@ -1,0 +1,678 @@
+/* Common css start here */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.ul, li {
+    list-style: none;
+    text-align: center;
+
+}
+
+
+.container {
+    width: 1190px;
+    margin: 0 auto;
+
+
+}
+
+.img {
+    width: 100%;
+    max-width: 100%;
+    vertical-align: middle;
+}
+
+#menu_bar {
+    padding-top: 43px;
+    padding-bottom: 38px;
+}
+
+
+
+
+.menu_row{
+       display: flex;
+       align-items: center;
+       justify-content: space-between;
+
+}
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+
+
+
+
+.menu_row.menu_logo {
+    width: 167px;
+
+}
+
+
+
+.menu_items, ul {
+    display: flex;
+    gap: 74px;
+    
+}
+
+.menu_items ul li a {
+    font-size: 14px;
+    font-weight: 600px;
+    color: #333333;
+    font-family: "Montserrat", sans-serif;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu_items ul li a:hover {
+    color: aqua;
+}
+
+
+
+/*This banner part starts */
+#banner {
+    background: url('../Images/bannerBg.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 155px;
+    padding-bottom: 151px;
+}
+
+.banner_card {
+
+    width: 643px;
+    background: #DFE9F4;
+    border-radius: 10px;
+    padding: 37px 58px 41px 39px;
+    margin-left: auto;
+}
+
+.banner_card h2 {
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    color: #333333;
+    letter-spacing: 3px;
+}
+
+.banner_card h1 {
+    width: 421px;
+    font-size: 52px;
+    font-weight: 700px;
+    font-family: "Montserrat", sans-serif;
+    color: #054C73;
+    margin-top: 20px;
+    margin-bottom: 28px;
+}
+
+.banner_card p {
+    color: #333333;
+    font-size: 18px;
+    font-weight: 400px;
+    line-height: 39px;
+    font-family: "Montserrat", sans-serif;
+}
+
+
+.banner_card a {
+    padding: 30px 40px;
+    ;
+    background: #054C73;
+    border-radius: 50px;
+    margin-top: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    color: #FFFFFF;
+}
+
+/* This is where banner part ends */
+
+
+
+#support {
+    background: #F2F5FF;
+    padding-top: 46px;
+    padding-bottom: 49px;
+    display: flex;
+}
+
+
+
+
+.support_row {
+    display: flex;
+
+}
+
+
+.support_col-1 {
+    display: flex;
+    gap: 27px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.support_col-1:hover {
+  color: blue;
+  
+}
+
+
+.fa-regular fa-truck{
+    font-size: 83px;
+    display: flex;
+}
+
+
+ 
+ 
+
+
+
+.support_col-1 div h1 {
+
+    width: 163px;
+    height: 29px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    line-height: 100%;
+
+}
+
+.support_col-1 div p {
+    width: 226px;
+    height: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+
+
+/* 2 */
+.support_col-2 {
+
+    color: #111111;
+    display: flex;
+
+
+}
+
+.support_col-2:hover {
+    color: blue;
+}
+
+.fa-solid fa-arrows-spin {
+    font-size: 83px;
+    height: 50px;
+    color: #111111;
+
+
+}
+
+.support_col-2 h1 {
+
+    width: 163px;
+    height: 29px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    line-height: 100%;
+
+}
+
+.support_col-2 p {
+    width: 226px;
+    height: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* 3 */
+.support_col-3 {
+
+    color: #111111;
+    display: flex;
+
+
+}
+
+.support_col-3:hover {
+    color: blue;
+}
+
+.fa-solid fa-shield {
+    font-size: 83px;
+    height: 50px;
+    color: #111111;
+
+
+}
+
+.support_col-3 h1 {
+
+    width: 163px;
+    height: 29px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    line-height: 100%;
+
+}
+
+.support_col-3 p {
+    width: 226px;
+    height: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* This is where Support part starts */
+#section {
+    margin-top: 60px;
+
+}
+
+
+.common_header h2 {
+    font-size: 359;
+     margin-top: 50px;
+    color: #333333;
+    font-weight: 700;
+    text-align: center;
+}
+
+.common_header p {
+
+    font-weight: 400px;
+    font-family: "Montserrat", sans-serif;
+    color: #666666;
+    line-height: 100%;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+
+
+.test {
+    gap: 36px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.collection-1 {
+    width: 355px;
+    height: 434px;
+
+    margin-top: 0px;
+    
+
+
+}
+
+.collection-1:hover {
+    margin-top: 65px;
+    transition: all-linear, 4s;
+}
+
+.collection-2 {
+
+    width: 355px;
+    height: 434px;
+    gap: 35;
+    justify-content: space-between;
+}
+
+.collection-2:hover {
+    margin-top: 65px;
+    transition: all-linear,4s;
+
+}
+
+
+.collection-3 {
+    width: 355px;
+    height: 434;
+    gap: 36;
+    justify-content: space-between;
+
+}
+
+.collection-3:hover {
+    margin-top: 65px;
+    transition: all-linear,4s
+}
+
+
+
+
+
+/* This is where Support part ends */
+
+/* This is where lorem part starts */
+
+.lorem{
+    background: #F2F5FF;
+    display: flex;
+
+}
+
+.lorem-row{
+
+      padding-top: 355px;
+      padding-left: 155px;
+      padding-bottom: 397px;
+}
+
+h2{
+    font-weight: 700;
+    font-family: Montserrat;
+    font-size: 32px;
+    line-height:  100%;
+}
+
+p{
+    font-weight: 400;
+    line-height:39px ;
+}
+
+.lorem-row a{
+    background: #054C73;
+    color: white;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    padding-left: 57px;;
+    padding-right: 57px; 
+    border-radius: 50px;
+     
+}
+
+.img{
+    width: 568px;
+    height: 754px;
+}
+/* This is where lorem part ends */
+/* This is where range part starts */
+
+#range{
+    margin-top: 55px;
+}
+
+
+
+
+.range_singlecard{
+    width: 381px;
+    
+    
+}
+
+.range_image h2{
+  
+      font-size: 24px;
+      font-weight: 600px;
+      color: #333333;
+       font-family: Montserrat;
+       text-align: center;
+       margin-top: 30px;
+       display: flex;
+}
+
+.range_singlecard.img_overlap{
+    width: 100%;
+    height: 480%;
+    background: rgba(104, 5, 5, 0.438);
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    position: absolute;
+    top: 0;
+    left: 0px;
+    transform: scale(0);
+    transition: all-linear,4s;
+}
+
+.image_overlap button,a{
+    font-size: 30px;
+    color: #610a0a1e;
+    background: transparent;
+    border: none;
+    height: fit-content;
+    width: fit-content;
+    
+}
+
+#range{
+    margin-top: 55px;
+}
+
+
+
+
+.range_singlecard{
+    width: 381px;
+    
+}
+
+.range_image h2{
+  
+      font-size: 24px;
+      font-weight: 600px;
+      color: #333333;
+       font-family: Montserrat;
+       text-align: center;
+       margin-top: 30px;
+}
+
+.range_singlecard.img_overlap{
+    width: 100%;
+    height: 480%;
+    background: rgba(104, 5, 5, 0.438);
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    position: absolute;
+    top: 0;
+    left: 0px;
+    transform: scale(0);
+    transition: all-linear,4s;
+}
+
+.image_overlap button,a{
+    font-size: 30px;
+    color: #610a0a1e;
+    background: transparent;
+    border: none;
+    height: fit-content;
+    width: fit-content;
+    
+}
+
+#range{
+    margin-top: 55px;
+}
+
+
+
+
+.range_singlecard{
+    width: 381px;
+    
+}
+
+.range_image h2{
+  
+      font-size: 24px;
+      font-weight: 600px;
+      color: #333333;
+       font-family: Montserrat;
+       text-align: center;
+       margin-top: 30px;
+}
+
+.range_singlecard.img_overlap{
+    width: 100%;
+    height: 480%;
+    background: rgba(104, 5, 5, 0.438);
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    position: absolute;
+    top: 0;
+    left: 0px;
+    transform: scale(0);
+    transition: all-linear,4s;
+}
+
+.image_overlap button,a{
+    font-size: 30px;
+    color: #610a0a1e;
+    background: transparent;
+    border: none;
+    height: fit-content;
+    width: fit-content;
+    
+}
+/* This is where range part ends */
+/* This is where work work part start */
+
+#work{
+    margin-top: 55px;
+}
+
+.work-row h2{
+        text-align: center;
+}
+
+.work-row p{
+     text-align: center;
+}
+
+.work-image-1{
+    width: 381px;
+}
+
+p{
+    text-align: center;
+     font-weight: 400;
+    font-family: Montserrat;
+    color: #666666;
+}
+
+h2{
+     text-align: center;
+    font-weight: 700;
+    font-family: Montserrat;
+}
+
+.work-image-2{
+    width: 381px;
+}
+
+h2 {
+       text-align: center;
+        text-align: center;
+        font-weight: 700;
+        font-family: Montserrat;
+}
+
+p{
+    text-align: center;
+     font-weight: 400;
+    font-family: Montserrat;
+    color: #666666;
+}
+
+.work-image-3{
+    width: 381px;
+}
+
+h2{
+    text-align: center;
+    font-weight: 700;
+    font-family: Montserrat;
+}
+
+p{
+    text-align: center;
+    font-weight: 400;
+    font-family: Montserrat;
+    color: #666666;
+}
+
+/* This is where mail section starts */
+
+#mail{
+    background: #F2F5FF;
+    padding-top:  59px;
+    padding-bottom: 60px;
+}
+
+.mail-list h2{
+    font-size: 544px;
+    font-weight: 700;
+     font-family: Montserrat;
+     text-align: center;
+    
+}
+
+.mail-list p{
+    width: 514px;
+    font-size: 20px;
+    font-weight: 400;
+     font-family: Montserrat;
+     text-align: center;
+     margin: 0auto;
+     margin-top: 10px;
+     line-height: 39px;
+
+
+}
+
+#mailing form{
+    width: 486px;
+    background: #FFFFFF;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#mailing form button{
+       padding: 27px,45px;
+       background: #054C73;
+       font-size: 16px;
+       font-weight: 700px;
+         font-family: Montserrat;
+         border: none;
+
+}
+
+#mailing form input{
+    width: 100%;
+    outline: none;
+    border: none;
+    padding-left: 25px;
+}
+
+#mailing form input::placeholder{
+    color: red;
+}
+
+/* This is where mail part ends */
